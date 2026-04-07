@@ -110,23 +110,16 @@ A testing module that validates:
 ### Prerequisites
 
 - Python 3.8+
-- Virtual environment (included: `venv-mcp/`)
 - OpenAI API key with GPT-4o access
 
 ### Installation
 
-1. **Activate the virtual environment**:
+1. **Install dependencies from requirements.txt**:
    ```bash
-   # Windows
-   .\venv-mcp\Scripts\activate
+   pip install -r requirements.txt
    ```
 
-2. **Install dependencies** (or use the existing venv-mcp):
-   ```bash
-   pip install python-dotenv langchain langchain-openai langchain-mcp-adapters fastmcp
-   ```
-
-3. **Configure environment**:
+2. **Configure environment**:
    Create a `.env` file in the project root:
    ```
    OPENAI_API_KEY=your_api_key_here
@@ -237,7 +230,7 @@ Agent-MCP/
 │   └── test_mcp.py       # MCP server tests
 ├── tests/
 │   └── unit.py           # Unit tests (empty)
-├── venv-mcp/             # Python virtual environment
+├── requirements.txt      # Package requirements for this project.
 └── README.md             # This file
 ```
 
@@ -249,17 +242,6 @@ Agent-MCP/
 - **OpenAI GPT-4o** - Language model
 - **asyncio** - Async operations
 - **python-dotenv** - Environment management
-
-## Dependencies Located in `venv-mcp/Lib/site-packages/`
-
-- langchain, langchain-openai, langchain-mcp-adapters
-- fastmcp
-- httpx (for HTTP client)
-- pydantic (data validation)
-- click, typer (CLI tools)
-- jsonpatch, jsonpointer (JSON utilities)
-- cryptography, authlib (security)
-- And 30+ supporting packages
 
 ## Troubleshooting
 
